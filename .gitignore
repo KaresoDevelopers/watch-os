@@ -1,0 +1,9 @@
+.gradle/
+**/build/
+local.properties
+google-services.json
+*.iml
+.idea/
+
+# Vosk wake-word model (download: see README)
+phone/src/main/assets/model-es/
